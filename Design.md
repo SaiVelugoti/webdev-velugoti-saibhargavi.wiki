@@ -1,0 +1,1 @@
+`![](WebDevGYM.vpp://diagram/Cr2dTPqGAqAAFAj_)`
