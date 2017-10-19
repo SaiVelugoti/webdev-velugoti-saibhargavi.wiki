@@ -1,6 +1,5 @@
 [[images/ClassDiagram1.jpg]]
 
-
 ## Description:
 
 ### One to Many Relationships:
