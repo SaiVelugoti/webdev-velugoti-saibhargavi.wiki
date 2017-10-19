@@ -1,1 +1,1 @@
-`![](WebDevGYM.vpp://diagram/Cr2dTPqGAqAAFAj_)`
+[[images/Class Diagram1.jpg]]
