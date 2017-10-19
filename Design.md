@@ -1,4 +1,4 @@
-[[images/Class Diagram1.jpg]]
+[[ images/Class Diagram1.jpg]]
 
 ## Description:
 
