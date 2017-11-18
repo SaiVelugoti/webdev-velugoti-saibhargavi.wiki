@@ -1,4 +1,4 @@
-# GYMStats
+# EveTrack
 
 With a lot of events happening around the world, people often try to find the events of their interest and make it to some of the events. Also, they would like to follow other users and see that events that they are attending.
 
