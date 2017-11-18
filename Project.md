@@ -1,44 +1,44 @@
 # GYMStats
 
-With the growing attention towards health, people are more interested in hitting the gym regularly. However, everyone is completely occupied throughout the day. Given this situation, it kills time if the gym is too busy and people have to wait for long hours to get access to the facilities. 
+With a lot of events happening around the world, people often try to find the events of their interest and make it to some of the events. Also, they would like to follow other users and see that events that they are attending.
 
-This can be avoided to a great extent if users are provided with the statistics about how busy the gym is at a given time, based on previous data. The website would allow users to search for the gyms at any location, check out the hours when the gym would be free and can register for a spot if the gym provides reservation facility.
+This project provides an interface where users can register for events, follow other users and check out the events on their profile. 
 
 ## Domain objects
-- Gym: Has an admin, registered users, and equipment
-- Type of equipment: Each gym divides its equipment into different categories
-- Reviews: About the gym facilities or any other related info
+- Events
+- Comments/Reviews about the event
+- Interested Events
 
 ## Human users:
-- Admin of the gym
-- Registered users of the gym
+- Admin of the system
+- Registered users
 - Unregistered users
 
 ## Using the website
 Admin:
-- Can add a gym to the list
-- Monitor(add or delete) the gym equipment from the list
-- Update gym timings in case of any change
+- Can create/update/delete users upon request
+- Can add an event to the list
+- Can view/update/remove any event
 
 Registered Users
-- Check the timings and crowd of the gym
-- Register a slot if the gym permits
-- Comment on the gym facilities
+- Can check the event details
+- Can add an event to wishlist
+- Can add/update/delete comments for an event
 
 Unregistered Users
 - Can register for the website
-- Check the timings and crowd of the gym
-- Check comments posted by registered users
+- Can search for events
+- Can view comments for an event
 
 ## Human user relations with other users and domain objects
-- Admin of the gym: Add the gym to the list, Maintain the list of equipment, Block/Unblock a user, Review and reply to comments of the user
-- Registered users of the gym: Use gym equipment, Can provide ratings to a gym and write reviews, Book a slot to use the equipment
-- Unregistered users: View the list of gyms, view reviews, register for the gym
+- Admin: Add the event to the list, Block/Unblock a user, Review and reply to comments of the user
+- Registered users: Search for events, Can provide reviews to an event, Add an event to wishlist
+- Unregistered users: Search for events, view reviews, can register for the website
 
 ## Domain relations with other domain objects
-* Gym: Each gym can have any number of categories of equipment
-* Gym: Can have any number of reviews
-* Type of equipment: A specific type may or may not be available at a gym
-* Type of equipment: Ratings can be specific to equipment
-* Reviews: Each gym can have any number of reviews
-* Reviews: Reviews can be written for the entire facility or a particular equipment
+* Event: Each event can belong to different categories (Ex: Music, Tech)
+* Event: Can have any number of reviews
+* An event can be part of wishlist for many users
+* Interested Events(Wishlist) can have any number of events
+* Each event can have any number of reviews
+* Reviews can be written for the entire website or for a particular event
